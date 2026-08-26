@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/benchmarks/">
+    <Project Path="benchmarks/SortingAlgorithms.Benchmarks/SortingAlgorithms.Benchmarks.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/SortingAlgorithms.Core/SortingAlgorithms.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/SortingAlgorithms.Tests/SortingAlgorithms.Tests.csproj" />
+  </Folder>
+</Solution>
