@@ -66,4 +66,17 @@ public class QuickSortTests
 
         Assert.Equal(expected, input);
     }
+
+    [Fact]
+    public void Sort_LargeSortedArray_DoesNotOverflowTheStack()
+    {
+        // With the last element as pivot, a sorted array is the worst case for the recursion depth.
+        var sorter = new QuickSort<int>();
+        int[] input = Enumerable.Range(0, 200_000).ToArray();
+        int[] expected = (int[])input.Clone();
+
+        sorter.Sort(input);
+
+        Assert.Equal(expected, input);
+    }
 }
