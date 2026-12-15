@@ -12,7 +12,7 @@ The code is in `Sorting-Algorithms/`.
 - `src/SortingAlgorithms.Core`: `BubbleSort`, `QuickSort` (Lomuto partition, middle pivot), `MergeSort` and
   `HeapSort` (binary max-heap). All of them implement `ISortAlgorithm<T>` and sort an array in
   place, for any `T` that implements `IComparable<T>`.
-- `tests/SortingAlgorithms.Tests`: 16 xUnit tests. They cover unsorted and already sorted arrays,
+- `tests/SortingAlgorithms.Tests`: 17 xUnit tests. They cover unsorted and already sorted arrays (also 200,000 items),
   duplicates and negative numbers, empty arrays and strings.
 - `benchmarks/SortingAlgorithms.Benchmarks`: compares the four algorithms on the same 1,000
   random integers, with `MemoryDiagnoser` on.
