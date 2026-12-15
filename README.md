@@ -9,7 +9,7 @@ memory, not only the Big O on paper.
 
 The code is in `Sorting-Algorithms/`.
 
-- `src/SortingAlgorithms.Core`: `BubbleSort`, `QuickSort` (Lomuto partition), `MergeSort` and
+- `src/SortingAlgorithms.Core`: `BubbleSort`, `QuickSort` (Lomuto partition, middle pivot), `MergeSort` and
   `HeapSort` (binary max-heap). All of them implement `ISortAlgorithm<T>` and sort an array in
   place, for any `T` that implements `IComparable<T>`.
 - `tests/SortingAlgorithms.Tests`: 16 xUnit tests. They cover unsorted and already sorted arrays,
@@ -35,14 +35,15 @@ One run on my PC (AMD Ryzen 5 3600, Windows 11, .NET 10.0.13), N = 1,000:
 
 | Algorithm | Mean | Allocated |
 |---|---:|---:|
-| QuickSort | 24.46 μs | 3.93 KB |
-| HeapSort | 31.37 μs | 3.93 KB |
-| MergeSort | 57.79 μs | 94.07 KB |
-| BubbleSort | 1,825.71 μs | 3.93 KB |
+| QuickSort | 18.73 μs | 3.93 KB |
+| MergeSort | 41.67 μs | 94.07 KB |
+| HeapSort | 45.24 μs | 3.93 KB |
+| BubbleSort | 1,789.08 μs | 3.93 KB |
 
 The 3.93 KB in every row is the copy of the input array that each run sorts. MergeSort is the
 only one that allocates more, because it creates temporary arrays when it merges.
-Your numbers will be different on another machine.
+Your numbers will be different on another machine. Even on my PC they move: in an earlier run
+HeapSort took 31 μs and MergeSort 58 μs, so treat small gaps as noise.
 
 ## What is missing
 
